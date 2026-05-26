@@ -680,7 +680,7 @@ class HomeView extends GetView<HomeController> {
                                 borderRadius: BorderRadius.circular(8),
                               ),
                               child: const Text(
-                                'Rp 75.000/bln',
+                                'Rp 39.000/bln',
                                 style: TextStyle(
                                   fontSize: 9,
                                   fontWeight: FontWeight.bold,
